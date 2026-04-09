@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/activitylist.tsx","./src/components/calorietraker.tsx","./src/components/caloriesdisplay.tsx","./src/components/form.tsx","./src/data/category.ts","./src/reducers/activity-reducers.ts","./src/types/index.ts"],"version":"5.6.3"}
